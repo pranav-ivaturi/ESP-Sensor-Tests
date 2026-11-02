@@ -4,11 +4,11 @@
  * =====================================================================
  *
  * WIRING:
-    *   VL53L0X VIN   ->  ESP32 3V3
+ *   VL53L0X VIN   ->  ESP32 3V3
  *   VL53L0X GND   ->  ESP32 GND
  *   VL53L0X SDA   ->  ESP32 GPIO21
  *   VL53L0X SCL   ->  ESP32 GPIO22
- *   VL53L0X XSHUT ->  3V3 (or leave unconnected if the board pulls it high)
+    *   VL53L0X XSHUT ->  3V3 (or leave unconnected if the board pulls it high)
  *   VL53L0X GPIO1 ->  not connected (interrupt output, unused)
  *
  * NOTES:
