@@ -1,5 +1,5 @@
 idf_component_register(
-    SRCS "ICM42688_Test.c"
+    SRCS "main.c"
     INCLUDE_DIRS "."
-    REQUIRES esp_driver_i2c
+    PRIV_REQUIRES esp_driver_i2c
 )

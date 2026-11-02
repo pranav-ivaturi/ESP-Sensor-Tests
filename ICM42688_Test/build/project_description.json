@@ -1,7 +1,7 @@
 {
     "version":            "1.3",
     "project_name":       "ICM42688_Test",
-    "project_version":    "1",
+    "project_version":    "537e29da-dirty",
     "project_path":       "C:/Users/Prana/Documents/LOOP/ESP Sensor Tests/ICM42688_Test",
     "idf_path":           "C:/esp/v6.0.2/esp-idf",
     "build_dir":          "C:/Users/Prana/Documents/LOOP/ESP Sensor Tests/ICM42688_Test/build",
@@ -1760,12 +1760,12 @@
             "dir": "C:/Users/Prana/Documents/LOOP/ESP Sensor Tests/ICM42688_Test/main",
             "type": "LIBRARY",
             "lib": "__idf_main",
-            "reqs": [ "esp_driver_i2c" ],
-            "priv_reqs": [],
+            "reqs": [],
+            "priv_reqs": [ "esp_driver_i2c" ],
             "managed_reqs": [],
             "managed_priv_reqs": [],
             "file": "C:/Users/Prana/Documents/LOOP/ESP Sensor Tests/ICM42688_Test/build/esp-idf/main/libmain.a",
-            "sources": [ "C:/Users/Prana/Documents/LOOP/ESP Sensor Tests/ICM42688_Test/main/ICM42688_Test.c" ],
+            "sources": [ "C:/Users/Prana/Documents/LOOP/ESP Sensor Tests/ICM42688_Test/main/main.c" ],
             "include_dirs": [ "." ]
         },
         "mbedtls": {
@@ -3899,8 +3899,8 @@
             "dir": "C:/Users/Prana/Documents/LOOP/ESP Sensor Tests/ICM42688_Test/main",
             "source": "project_components",
             "lib": "__idf_main",
-            "reqs": [ "esp_driver_i2c" ],
-            "priv_reqs": [],
+            "reqs": [],
+            "priv_reqs": [ "esp_driver_i2c" ],
             "managed_reqs": [],
             "managed_priv_reqs": [],
             "include_dirs": [ "." ]
