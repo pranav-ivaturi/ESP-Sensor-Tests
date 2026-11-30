@@ -1,0 +1,23 @@
+Command: cmake -G Ninja -B C:\Users\Prana\Documents\LOOP\ESP Sensor Tests\GY906\build-codex -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Espressif\tools\python\v6.0.2\venv\Scripts\python.exe -DESP_PLATFORM=1 -DCCACHE_ENABLE=True C:\Users\Prana\Documents\LOOP\ESP Sensor Tests\GY906
+-- IDF_TARGET not set, using default target: esp32
+-- Found Git: C:/Espressif/tools/git/bin/git.exe (found version "2.55.0.windows.4")
+-- Component directory C:/esp/v6.0.2/esp-idf/components/mqtt does not contain a CMakeLists.txt file. No component will be added
+-- git rev-parse returned 'fatal: detected dubious ownership in repository at 'C:/esp/v6.0.2/esp-idf'
+'C:/esp/v6.0.2/esp-idf' is owned by:
+	PranavS_Laptop/Prana (S-1-5-21-2878281784-2180339241-1406401216-1001)
+but the current user is:
+	PranavS_Laptop/CodexSandboxOffline (S-1-5-21-2878281784-2180339241-1406401216-1004)
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory C:/esp/v6.0.2/esp-idf'
+-- Minimal build - OFF
+-- ccache will be used for faster recompilation
+-- The C compiler identification is unknown
+-- The CXX compiler identification is unknown
+-- The ASM compiler identification is unknown
+-- Found assembler: C:/Users/Prana/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc.exe
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - failed
+-- Check for working C compiler: C:/Users/Prana/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc.exe
+-- Check for working C compiler: C:/Users/Prana/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc.exe - broken
+-- Configuring incomplete, errors occurred!
