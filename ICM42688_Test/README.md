@@ -45,6 +45,8 @@ This project interfaces the **ICM-42688-P 6-axis IMU** with an ESP32 using the I
 - ESP32 board package
 - Wire.h library (included with Arduino IDE)
 
+The current `main/main.c` contains Arduino C++ (`Wire`, `Serial`, `setup`, and `loop`), although the surrounding project uses ESP-IDF and names the file `.c`. It cannot be built as a normal ESP-IDF C source in its current form. To use Arduino IDE, copy the code into an Arduino `.ino` sketch; otherwise the project needs an Arduino-as-component setup and C++ source configuration.
+
 ## Working Principle
 
 1. Initializes I²C communication between the ESP32 and the IMU.
@@ -54,7 +56,7 @@ This project interfaces the **ICM-42688-P 6-axis IMU** with an ESP32 using the I
 5. Collects 100 samples of accelerometer, gyroscope, and temperature data.
 6. Calculates the average values of all measurements.
 7. Prints the results to the Serial Monitor at 115200 baud.
-8. Repeats the measurement cycle every second.
+8. Waits one second after each measurement cycle; sampling itself also takes at least one second.
 
 ## Output
 
