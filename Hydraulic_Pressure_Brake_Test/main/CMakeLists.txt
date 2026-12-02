@@ -1,5 +1,8 @@
+
 idf_component_register(
-    SRCS "Hydraulic_Pressure_Brake_Test.c"
+    SRCS "main.c"
     INCLUDE_DIRS "."
-    REQUIRES esp_adc
+    PRIV_REQUIRES
+        esp_adc
+        esp_timer
 )

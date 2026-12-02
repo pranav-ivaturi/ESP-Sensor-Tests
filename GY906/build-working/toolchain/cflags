@@ -1,6 +1,0 @@
--Wno-frame-address
--mlongcalls
--fno-builtin-memcpy
--fno-builtin-memset
--fno-builtin-bzero
-"-specs=C:/Users/Prana/Documents/LOOP/ESP Sensor Tests/GY906/build-working/specs/picolibc.specs"
