@@ -32,12 +32,15 @@ Each project is maintained as an independent ESP-IDF project so that sensors can
 | `3_Magnets` | Wheel RPM/speed measurement using three magnets |
 | `4_Magnets` | Wheel RPM/speed measurement using four magnets |
 | `ADS1115_Test` | Testing the ADS1115 external ADC |
+| `BNO055_BMP280_Test` | I²C scan and combined BNO055 (NDOF) and BMP280 test |
+| `ESP_Health_Check` | Minimal ESP32 serial/health check |
 | `ESP_Sensor_Tests_4_Magnets` | ESP32 sensor/encoder test using four magnets |
-| `GY906_Test` | GY-906 infrared temperature sensor testing |
+| `GY906` | GY-906 / MLX90614 infrared temperature sensor test |
 | `HallEffect_Test` | Hall-effect sensor testing |
 | `Hydraulic_Pressure_Brake_Test` | Analog hydraulic brake pressure measurement |
 | `ICM42688_Test` | ICM-42688-P IMU testing |
 | `JohnsonMotor_Encoder_Test` | Motor and encoder testing |
+| `Lidar_Test` | VL53L0X I²C detection and model-ID communication test |
 | `LVMS_Test` | LVMS-related sensor/system testing |
 | `Optocoupler_GPIO_Test` | GPIO testing using an optocoupler |
 | `Optocoupler_Test` | HY-M154 / 817 optocoupler testing |
@@ -81,8 +84,13 @@ Typical I²C addresses used during testing:
 | Sensor | Address |
 |---|---|
 | BNO055 | `0x28` |
+| ADS1115 | `0x48` |
+| GY-906 / MLX90614 | `0x5A` |
+| ICM-42688-P | `0x68` |
 | VL53L0X | `0x29` |
-| BMP280 | `0x76` / `0x77` |
+| BMP280 | `0x77` in `BNO055_BMP280_Test` |
+
+These are the addresses compiled into the current test sources (where applicable), rather than a guarantee of every breakout-board configuration. In particular, I²C address-select pins and board jumpers can change them.
 
 ---
 
@@ -156,6 +164,8 @@ Sensor_Test/
 ```
 
 Generated ESP-IDF build files are excluded from version control.
+
+`ESP_Sensor_Tests_4_Magnets` contains a nested copy of the four-magnet project; use the top-level `4_Magnets` project for normal builds.
 
 ---
 
